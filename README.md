@@ -1,5 +1,7 @@
 # 亲子英语 AI Skills / Parent-English AI Skills
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 为「地道亲子英语」系列打造的 **6 个 AI Agent 技能**，覆盖从 YouTube 素材发现、双语字幕、HTML 课程站、双网盘交付到社交配文的完整工作流。
 
 AI agent skills for a parent-child English channel: 6 skills covering source discovery, subtitling, lesson-site generation, delivery and publishing.
@@ -142,4 +144,4 @@ See `skills/parent-english-html/SKILL.md` Step 4 for the placeholder conventions
 
 ## License
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (source-available license derived from MIT; see [the-shop/mitnc](https://github.com/the-shop/mitnc)).
